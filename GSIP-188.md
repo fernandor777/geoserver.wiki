@@ -22,7 +22,7 @@ This proposal is for GeoServer 2.16.3
 
 ### Motivation
 
-I would like to propose adding a per-layer configuration option for hidding attributes from output responses and writting (transactions) but having them available for filtering, this will work on both: simple and complex features.
+I would like to propose adding a per-layer configuration option for hiding attributes from output responses and writing (transactions) but having them available for filtering, this will work on both: simple and complex features.
 
 This will become really useful on some interesting scenarios like:
 - Layer definition CQL filtering on hidden attribute on alias-named layer (republished) without output the filter-attribute on output responses or modifying it.
@@ -30,10 +30,10 @@ This will become really useful on some interesting scenarios like:
 
 ## Proposal
 
-Complex and simple features are mutable types, so an effective approach for hidding certain paths
+Complex and simple features are mutable types, so an effective approach for hiding certain paths
 could be removing attributes on them using a paths-black-list after filtering/sort process.
 
-I'm thinking to do this hidding process on a FeatureSource Wrapper/Decorator, following same approach
+I'm thinking to do this hiding process on a FeatureSource Wrapper/Decorator, following same approach
 as some Geoserver security classes and extending abstract class:
 
     org.geoserver.security.decorators.DecoratingFeatureSource

@@ -1,14 +1,14 @@
-# GSIP 188 - Title
+# GSIP 188 - Hidden and filtering only fields on vector layers
 
 ## Overview
 
 ### Proposed By
 
-John Doe
+Fernando Miño
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.15-beta.
+This proposal is for GeoServer 2.16.3
 
 ### State
 
